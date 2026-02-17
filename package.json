@@ -6,7 +6,9 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@prisma/client": "4",
+    "elysia": "latest",
+    "prisma": "4"
   },
   "devDependencies": {
     "bun-types": "latest"
